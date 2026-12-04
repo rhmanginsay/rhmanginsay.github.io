@@ -94,6 +94,16 @@ details li + li { margin-top: .22rem; }
 .text-link { display: inline-block; margin-top: .55rem; color: var(--accent); font-size: .9rem; font-weight: 670; text-underline-offset: .2em; }
 .skill-list > div { display: grid; grid-template-columns: minmax(8rem, 10rem) 1fr; gap: 1.4rem; padding-block: .84rem; border-bottom: 1px solid var(--line); }
 .skill-list dt { font-weight: 670; }
+.athletics-discipline { margin-top: 1rem; }
+.athletics-list { list-style: none; margin: .35rem 0 0; padding: 0; }
+.athletics-list li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .2rem 1rem; padding: .75rem 0; border-bottom: 1px solid var(--line); }
+.athletics-list time, .gallery-card figcaption span { color: var(--muted); font-size: .9rem; }
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; margin-top: 1rem; }
+.gallery-card { max-width: 30rem; margin: 0; overflow: hidden; background: white; border: 1px solid var(--line); border-radius: 7px; }
+.gallery-card a { display: block; }
+.gallery-card a:focus-visible { outline-offset: -4px; }
+.gallery-card img { display: block; width: 100%; height: auto; }
+.gallery-card figcaption { display: grid; gap: .15rem; padding: .8rem 1rem; }
 .contact { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; margin-top: 3.8rem; padding: 1.6rem 1.75rem; background: var(--ink); border-radius: 7px; color: white; }
 .contact h2 { font-size: 2rem; }
 .contact p { margin-top: .42rem; color: #c4d7ce; }
@@ -124,7 +134,7 @@ details li + li { margin-top: .22rem; }
 @media print {
   @page { margin: 13mm; }
   html { font-size: 10pt; }
-  .masthead, .sidebar, .hero-actions, .ornament, .filters, .footer, .skip, summary { display: none !important; }
+  .masthead, .sidebar, .hero-actions, .ornament, .filters, .footer, .skip, #gallery, summary { display: none !important; }
   body, .hero, .contact, .snapshot, .research-card { background: white !important; color: black !important; }
   .frame { width: 100%; }
   .hero-inner { grid-template-columns: 1.3fr 1fr; padding-block: 0 1.3rem; gap: 2rem; }
