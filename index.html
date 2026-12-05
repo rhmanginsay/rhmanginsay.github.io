@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="style.css">
   <script defer src="site.js"></script>
   <script defer src="gallery.js"></script>
+  <script defer src="analytics.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -17,7 +18,8 @@
     <div class="frame header-inner">
       <a class="brand" href="#main" aria-label="Ralph H. Manginsay, top of page"><span class="monogram">RM</span><span>Ralph Manginsay</span></a>
       <nav class="top-nav" aria-label="Main navigation">
-        <a href="#experience">Experience</a><a href="#research">Research</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#athletics">Athletics</a> <a href="gallery.html">Media Gallery</a><a href="testimonials.html">Testimonials</a>
+        <a href="#experience">Experience</a><a href="#research">Research</a><a href="#education">Education</a><a href="#teaching">Teaching</a><a href="#skills">Skills</a><a href="#athletics">Athletics</a> <a href="papers.html">Papers</a>
+        <a href="gallery.html">Media Gallery</a><a href="testimonials.html">Testimonials</a>
       </nav>
       <a class="header-contact" href="#contact">Contact</a>
     </div>
@@ -53,9 +55,11 @@
           <a href="#experience">Experience</a>
           <a href="#research">Research</a>
           <a href="#education">Education</a>
+          <a href="#teaching">Teaching</a>
           <a href="#skills">Skills &amp; training</a>
           <a href="#memberships">Memberships</a>
           <a href="#athletics">Athletics</a>
+          <a href="#traffic">Profile traffic</a>
           <a href="#contact">Contact</a>
         </nav>
         <p class="revision">Updated December 2026</p>
@@ -70,12 +74,6 @@
               <div><h3>Project Technical Specialist</h3><p class="organization">Philippine Institute for Development Studies (PIDS)</p>
               <p>Supports the evaluation of DepEd’s voucher program for senior high school technical-vocational education through administrative data analysis and field research.</p>
               <details><summary>Role details</summary><ul><li>Cleaned and analyzed administrative data on enrollment, voucher participation and skills certification.</li><li>Coordinated fieldwork and supported focus group discussions and key informant interviews.</li><li>Contributed to analysis of program relevance, learner outcomes and voucher subsidy costs.</li></ul></details></div>
-            </article>
-            <article class="position">
-              <p class="date">Dec 2024 – Jun 2026</p>
-              <div><h3>Economics Teaching Appointments</h3><p class="organization">University of the Philippines School of Economics</p>
-              <p>Supported undergraduate instruction in Economics 11 (Markets and the State) and Economics 100.1 (Introduction to Macroeconomic Theory and Policy).</p>
-              <details><summary>Role details</summary><ul><li>Facilitated discussions, reviews and consultations using structured problem sets.</li><li>Supported assessment, examination administration and course platform management.</li></ul></details></div>
             </article>
             <article class="position">
               <p class="date">Jun – Aug 2025</p>
@@ -102,7 +100,8 @@
 
         <section class="cv-section" id="research" aria-labelledby="research-title">
           <div class="section-heading"><h2 id="research-title">Selected research</h2></div>
-          <a class="text-link" href="https://github.com/rhmanginsay/rhmanginsay.github.io/tree/main/portfolio">Portfolio on GitHub</a>
+          <a class="text-link" href="papers.html">View all papers</a>
+          <a class="text-link research-portfolio" href="https://github.com/rhmanginsay/rhmanginsay.github.io/tree/main/portfolio">Portfolio on GitHub</a>
           <div class="filters" role="group" aria-label="Filter research by topic" hidden>
             <button type="button" data-filter="all" aria-pressed="true">All</button>
             <button type="button" data-filter="education" aria-pressed="false">Education</button>
@@ -155,6 +154,21 @@
             <article class="position"><div><h3>Master in Development Economics</h3><p class="organization">University of the Philippines Diliman</p><p>Philippine Center for Economic Development and SM Foundation scholarship recipient.</p></div></article>
             <article class="position"><div><h3>Bachelor of Science in Economics</h3><p class="organization">University of the Philippines Diliman</p><p>Dean’s List. Received scholarship support from the Fund Managers Association of the Philippines and the Korea Exchange Bank Foundation.</p></div></article>
           </div>
+        </section>
+
+        <section class="cv-section" id="teaching" aria-labelledby="teaching-title">
+          <div class="section-heading"><h2 id="teaching-title">Teaching</h2></div>
+          <div class="timeline">
+            <article class="position">
+              <p class="date">Jan – Jun 2026</p>
+              <div><h3>Teaching Assistant · Economics 100.1</h3><p class="organization">University of the Philippines School of Economics</p><p>Introduction to Macroeconomic Theory and Policy</p></div>
+            </article>
+            <article class="position">
+              <p class="date">Aug – Nov 2025</p>
+              <div><h3>Teaching Fellow · Economics 11</h3><p class="organization">University of the Philippines School of Economics</p><p>Markets and the State</p></div>
+            </article>
+          </div>
+          <p>Facilitated discussions, reviews and consultations, and supported assessments, exam administration and course platform management.</p>
         </section>
 
         <section class="cv-section" id="skills" aria-labelledby="skills-title">
@@ -223,6 +237,11 @@
             <div class="gallery-grid" data-gallery-limit="5"></div>
             <a class="text-link" href="gallery.html">View full media gallery</a>
           </section>
+        </section>
+
+        <section class="cv-section" id="traffic" data-web-only aria-labelledby="traffic-title">
+          <div class="section-heading"><h2 id="traffic-title">Profile traffic</h2></div>
+          <p id="traffic-status">Traffic data is not yet available.</p>
         </section>
 
         <section class="contact" id="contact" aria-labelledby="contact-title">

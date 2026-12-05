@@ -15,3 +15,9 @@ Keep employer-owned material, restricted datasets, and identifying interview inf
 ## Add gallery media
 
 Add an entry to the media list in `gallery.js`. Use an ISO date (`YYYY-MM-DD`) to keep entries sorted newest first. Set `thumbnail` to an image in `portfolio/gallery/` and `href` to the full image or a public video URL. The homepage displays up to five entries and `gallery.html` displays the complete list.
+
+## Papers, citations and traffic
+
+- Add published or unpublished work to `papers.html` using the existing cards. Include the year and publication status. For work you can share, add a link to its DOI, public page, or PDF under `portfolio/`. Keep the selected research on the homepage curated separately.
+- When a public Google Scholar profile is available, add its link to the Citation metrics section in `papers.html`. If you copy citations, h-index or i10-index onto the site, label them Google Scholar and include the snapshot date.
+- Set up a GoatCounter account for `rhmanginsay.github.io`, then add its public subdomain to `analytics.js`. In GoatCounter settings, enable **Allow adding visitor counts on your website**. The private dashboard tracks the site and the homepage shows its aggregate visit count. Keep dashboard access private and keep account credentials out of this repository.
