@@ -40,6 +40,11 @@ h1 { margin: .7rem 0 1.15rem; font: 400 clamp(3.6rem, 7.5vw, 7.45rem)/.94 var(--
 h1 span { color: #a8d1be; }
 .role { font-size: clamp(1.05rem, 2vw, 1.3rem); font-weight: 600; color: #e6f0ea; }
 .intro { max-width: 34rem; margin-top: .7rem; color: #c4d7ce; }
+.availability { max-width: 34rem; margin-top: 1.25rem; }
+.availability-status { display: flex; align-items: baseline; gap: .55rem; }
+.availability-status::before { content: ""; flex: 0 0 .55rem; height: .55rem; border-radius: 50%; background: #83e2a9; }
+.availability p + p { margin-top: .3rem; color: #c4d7ce; }
+.availability a { color: #f8faf5; font-weight: 680; text-underline-offset: .18em; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.75rem; }
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .55rem 1rem; border: 1px solid transparent; border-radius: 5px; font-size: .9rem; font-weight: 680; cursor: pointer; }
 .primary { color: #172f2b; background: #d6ebd9; }
