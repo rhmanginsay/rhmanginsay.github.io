@@ -107,7 +107,7 @@ details li + li { margin-top: .22rem; }
 .gallery-card { max-width: 30rem; margin: 0; overflow: hidden; background: white; border: 1px solid var(--line); border-radius: 7px; }
 .gallery-card a { display: block; }
 .gallery-card a:focus-visible { outline-offset: -4px; }
-.gallery-card img { display: block; width: 100%; height: auto; }
+.gallery-card img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; }
 .gallery-card figcaption { display: grid; gap: .15rem; padding: .8rem 1rem; }
 .contact { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; margin-top: 3.8rem; padding: 1.6rem 1.75rem; background: var(--ink); border-radius: 7px; color: white; }
 .contact h2 { font-size: 2rem; }
