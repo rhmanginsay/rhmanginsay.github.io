@@ -40,7 +40,7 @@ h1 { margin: .7rem 0 1.15rem; font: 400 clamp(3.6rem, 7.5vw, 7.45rem)/.94 var(--
 h1 span { color: #a8d1be; }
 .role { font-size: clamp(1.05rem, 2vw, 1.3rem); font-weight: 600; color: #e6f0ea; }
 .intro { max-width: 34rem; margin-top: .7rem; color: #c4d7ce; }
-.availability { max-width: 34rem; margin-top: 1.25rem; }
+.availability { max-width: 34rem; margin-top: 1.5rem; }
 .availability-status { display: flex; align-items: baseline; gap: .55rem; }
 .availability-status::before { content: ""; flex: 0 0 .55rem; height: .55rem; border-radius: 50%; background: #83e2a9; }
 .availability p + p { margin-top: .3rem; color: #c4d7ce; }
