@@ -38,6 +38,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .hero-label::before { content: ''; width: 1.7rem; height: 1px; background: #9ac7b5; }
 h1 { margin: .7rem 0 1.15rem; font: 400 clamp(3.6rem, 7.5vw, 7.45rem)/.94 var(--serif); letter-spacing: -.065em; }
 .hero-identity { --name-size: clamp(3.6rem, 7.5vw, 5.75rem); display: flex; align-items: center; gap: clamp(.75rem, 1.7vw, 1.4rem); }
+.sidebar-headshot { display: block; width: 4.5rem; height: auto; aspect-ratio: 1; object-fit: cover; border: 1px solid var(--line); border-radius: 50%; margin-bottom: 1rem; }
 .hero-headshot { display: block; flex: none; width: calc(1.88 * var(--name-size)); margin-block: .7rem 1.15rem; height: auto; aspect-ratio: 1; object-fit: cover; border: 2px solid #a8d1be; border-radius: 50%; }
 .hero-identity h1 { font-size: var(--name-size); }
 h1 span { color: #a8d1be; }
