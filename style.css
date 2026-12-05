@@ -37,6 +37,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .hero-label { color: #b1d1c4; display: flex; align-items: center; gap: .7rem; }
 .hero-label::before { content: ''; width: 1.7rem; height: 1px; background: #9ac7b5; }
 h1 { margin: .7rem 0 1.15rem; font: 400 clamp(3.6rem, 7.5vw, 7.45rem)/.94 var(--serif); letter-spacing: -.065em; }
+.hero-identity { display: flex; align-items: center; gap: clamp(.75rem, 1.7vw, 1.4rem); }
+.hero-headshot { display: block; flex: none; width: clamp(4.75rem, 9vw, 8rem); height: auto; aspect-ratio: 1; object-fit: cover; border: 2px solid #a8d1be; border-radius: 50%; }
 h1 span { color: #a8d1be; }
 .role { font-size: clamp(1.05rem, 2vw, 1.3rem); font-weight: 600; color: #e6f0ea; }
 .intro { max-width: 34rem; margin-top: .7rem; color: #c4d7ce; }
@@ -132,6 +134,8 @@ details li + li { margin-top: .22rem; }
   .sidebar { display: none; }
 }
 @media (max-width: 620px) {
+  .hero-identity { flex-direction: column; align-items: flex-start; gap: 0; }
+  .hero-headshot { margin-top: .9rem; }
   html { scroll-padding-top: 7.5rem; }
   .frame { width: calc(100% - 36px); }
   .header-inner { display: grid; grid-template-columns: 1fr auto; gap: .2rem .7rem; padding-block: .5rem .3rem; }
