@@ -73,6 +73,7 @@ h1 span { color: #a8d1be; }
 h2 { font: 400 clamp(2.25rem, 5vw, 3.2rem)/1.12 var(--serif); letter-spacing: -.045em; }
 .position { display: grid; grid-template-columns: minmax(8rem, 10rem) 1fr; gap: 1.4rem; padding-block: 1.35rem; border-bottom: 1px solid var(--line); }
 .position > div:last-child { grid-column: 2; }
+#education .position > div:last-child { grid-column: 1 / -1; }
 .date { color: var(--muted); font-size: .89rem; padding-top: .18rem; }
 h3 { font-weight: 700; font-size: 1.12rem; line-height: 1.37; }
 .organization { color: var(--accent); font-weight: 650; margin: .22rem 0 .47rem; }
