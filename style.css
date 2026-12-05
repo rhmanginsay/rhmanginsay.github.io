@@ -78,6 +78,8 @@ h1 span { color: #a8d1be; }
 .sidebar a[aria-current] { font-weight: 720; }
 .revision { font-size: .84rem; margin-top: 1.2rem; }
 .cv-section + .cv-section { margin-top: 3.8rem; }
+.about-bio { max-width: 68ch; margin-top: 1rem; }
+.about-bio p + p { margin-top: .85rem; }
 .section-heading { border-bottom: 2px solid var(--ink); padding-bottom: .68rem; }
 h2 { font: 400 clamp(2.25rem, 5vw, 3.2rem)/1.12 var(--serif); letter-spacing: -.045em; }
 .position { display: grid; grid-template-columns: minmax(8rem, 10rem) 1fr; gap: 1.4rem; padding-block: 1.35rem; border-bottom: 1px solid var(--line); }
