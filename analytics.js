@@ -18,8 +18,10 @@ if (goatCounterSite && location.hostname === "rhmanginsay.github.io") {
         return response.json();
       })
       .then(({ count }) => {
-        if (typeof count !== "string") return;
+        if (typeof count !== "string" || !count.trim()) return;
         snapshot.textContent = `${count} homepage visits since tracking began.`;
+        snapshot.closest("#traffic").hidden = false;
+        document.querySelector('a[href="#traffic"]').hidden = false;
       })
       .catch(() => {});
   }
