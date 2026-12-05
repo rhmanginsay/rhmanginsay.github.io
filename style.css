@@ -24,9 +24,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .brand, .top-nav a, .header-contact, .sidebar a, .button { text-decoration: none; }
 .brand { display: inline-flex; align-items: center; gap: .7rem; font-size: .92rem; font-weight: 680; white-space: nowrap; }
 .monogram { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; background: var(--ink); color: #fff; border-radius: .35rem; font-family: var(--serif); letter-spacing: -.03em; }
-.top-nav { display: flex; gap: clamp(1.25rem, 3vw, 2.5rem); }
+.top-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem clamp(.75rem, 1.6vw, 1.5rem); }
 .top-nav a, .header-contact { font-size: .9rem; font-weight: 620; }
-.top-nav a { color: var(--muted); }
+.top-nav a { color: var(--muted); white-space: nowrap; }
+.top-nav a[aria-current="page"] { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
 .top-nav a:hover, .header-contact:hover, .footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .header-contact { border: 1px solid #bdcec4; border-radius: 5px; padding: .35rem .9rem; }
 .hero { background: #172f2b; color: #f8faf5; }
