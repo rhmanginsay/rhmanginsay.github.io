@@ -141,7 +141,7 @@ details li + li { margin-top: .22rem; }
   .content-layout { display: block; padding-top: 2.75rem; }
   .sidebar { display: none; }
 }
-.menu-toggle, .print-citations, .print-contact { display: none; }
+.menu-toggle, .print-citations, .print-only { display: none; }
 .paper-list { display: grid; gap: .65rem; margin-top: 1rem; }
 .paper-disclosure { margin: 0; }
 .paper-disclosure > summary { width: auto; color: var(--ink); padding-block: .25rem; }
@@ -184,25 +184,28 @@ details li + li { margin-top: .22rem; }
   .masthead, .sidebar, .hero-actions, .ornament, .filters, .footer, .skip, [data-web-only], summary { display: none !important; }
   body, .hero, .contact, .snapshot, .research-card { background: white !important; color: black !important; }
   .frame { width: 100%; }
-  .hero-inner { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); align-items: start; padding-block: 0 .65rem; gap: 1rem; }
-  .hero-label::before { display: none; }
+  .print-only { display: block; }
+  .hero-inner { display: block; padding-block: 0 .65rem; }
+  .hero .snapshot, .hero-label { display: none; }
+  .hero .intro { max-width: none; }
+  .print-contact-line, .print-interests, .print-papers { margin-top: .35rem; }
+  .print-earlier { padding-top: .45rem; break-inside: avoid; }
+  .print-earlier p + p { margin-top: .15rem; }
+  .teaching-summary { margin-top: .35rem; }
+  #skills .skill-list { break-inside: avoid; }
   .hero-identity h1 { font-size: 22pt; line-height: 1.05; margin: .25rem 0 .35rem; }
   .hero-identity h1 br { display: none; }
   .hero .role { font-size: 11pt; }
   .hero .intro { margin-top: .35rem; }
-  .snapshot { border-color: #aaa; }
-  .snapshot dl { padding-inline: .55rem; }
-  .snapshot dl > div { padding-block: .25rem; }
-  .snapshot dl > div + div { border-color: #ddd; }
-  .snapshot dd { margin-top: 0; }
   h2, .contact h2 { font-size: 13pt; line-height: 1.2; }
   h3, h4 { font-size: 11.5pt; line-height: 1.25; }
   .hero *, .contact *, .research-card *, .position * { color: black !important; }
   .content-layout { display: block; padding: 0; }
-  .position { grid-template-columns: 8rem 1fr; gap: .6rem; padding-block: .45rem; }
+  .position { grid-template-columns: 9.25rem 1fr; gap: .6rem; padding-block: .45rem; }
   .position > div:last-child { grid-column: 2; }
   .cv-section + .cv-section, .contact { margin-top: .8rem; }
   .skill-list > div { padding-block: .3rem; }
+  .position .date { font-size: 9pt; white-space: nowrap; }
   .position .organization { margin: .1rem 0 .2rem; }
   .position details { margin-top: .2rem; }
   details[data-print-expand]::details-content { content-visibility: visible; }
@@ -211,7 +214,6 @@ details li + li { margin-top: .22rem; }
   .research-card[hidden] { display: block !important; }
   .research-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .contact { display: block; padding: 0; }
-  .print-contact { display: block; }
   .contact a { padding: 0; }
   a[href] { text-decoration: none !important; }
 }
