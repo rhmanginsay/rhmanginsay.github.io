@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://rhmanginsay.github.io/sitemap.xml
