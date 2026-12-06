@@ -177,6 +177,7 @@ details li + li { margin-top: .22rem; }
   .sports-cv p { margin-top: .22rem; }
   .sports-cv .athletics-list li { padding-block: .35rem; break-inside: avoid; }
   .print-citations { display: block; padding-inline-start: 1.2rem; }
+  .print-citations li:first-child { break-before: avoid; }
   .print-citations li { margin-bottom: .45rem; break-inside: avoid; }
   @page { margin: 13mm; }
   html { font-size: 10pt; }
@@ -192,8 +193,7 @@ details li + li { margin-top: .22rem; }
   .print-earlier { padding-top: .45rem; break-inside: avoid; }
   .print-earlier p + p { margin-top: .15rem; }
   .teaching-summary { margin-top: .35rem; }
-  #research { page-break-before: always; break-before: page; margin-top: 0; }
-  #research, #teaching, #skills, #memberships { break-inside: avoid; }
+  #teaching, #skills, #memberships { break-inside: avoid; }
   #research ~ .cv-section { margin-top: .6rem; }
   .print-teaching, .print-memberships { padding-top: .3rem; }
   .print-teaching ul { margin: .15rem 0; padding-inline-start: 1.2rem; }
