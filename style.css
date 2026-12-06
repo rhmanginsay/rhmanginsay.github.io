@@ -203,5 +203,6 @@ details li + li { margin-top: .22rem; }
   .research-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .contact { display: block; padding: 0; }
   .print-contact { display: block; }
-  .contact a { padding: 0; text-decoration: underline; }
+  .contact a { padding: 0; }
+  a[href] { text-decoration: none !important; }
 }
