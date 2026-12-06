@@ -137,7 +137,7 @@ details li + li { margin-top: .22rem; }
   .content-layout { display: block; padding-top: 2.75rem; }
   .sidebar { display: none; }
 }
-.menu-toggle, .print-citations { display: none; }
+.menu-toggle, .print-citations, .print-contact { display: none; }
 .paper-list { display: grid; gap: .65rem; margin-top: 1rem; }
 .paper-disclosure { margin: 0; }
 .paper-disclosure > summary { width: auto; color: var(--ink); padding-block: .25rem; }
@@ -186,7 +186,7 @@ details li + li { margin-top: .22rem; }
   .section-heading { break-after: avoid; }
   .research-card[hidden] { display: block !important; }
   .research-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .contact { padding: 0; }
+  .contact { display: block; padding: 0; }
+  .print-contact { display: block; }
   .contact a { padding: 0; text-decoration: underline; }
-  .contact a::after { content: ' (' attr(href) ')'; font-weight: 400; }
 }
