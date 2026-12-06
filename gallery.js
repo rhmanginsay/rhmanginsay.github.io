@@ -2,6 +2,7 @@
 const media = [
   {
     date: "",
+    category: "sports",
     title: "Tokai Jiu-Jitsu Academy",
     description: "Team photo",
     thumbnail: "portfolio/gallery/tokai-team.webp",
@@ -13,8 +14,14 @@ const media = [
 media.sort((first, second) => second.date.localeCompare(first.date));
 
 for (const grid of document.querySelectorAll("[data-gallery-limit]")) {
-  const limit = Number(grid.dataset.galleryLimit) || media.length;
-  for (const item of media.slice(0, limit)) {
+  const category = grid.dataset.galleryCategory;
+  const items = category
+    ? media.filter((item) => (item.category ?? "general") === category)
+    : media;
+  const section = grid.closest("[data-gallery-section]");
+  if (section) section.hidden = items.length === 0;
+  const limit = Number(grid.dataset.galleryLimit) || items.length;
+  for (const item of items.slice(0, limit)) {
     const card = document.createElement("figure");
     card.className = "gallery-card";
 

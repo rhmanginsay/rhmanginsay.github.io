@@ -14,7 +14,7 @@ Keep employer-owned material, restricted datasets, and identifying interview inf
 
 ## Add gallery media
 
-Add an entry to the media list in `gallery.js`. Use an ISO date (`YYYY-MM-DD`) to keep entries sorted newest first. Set `thumbnail` to an image in `portfolio/gallery/` and `href` to the full image or a public video URL. The homepage displays up to five entries and `gallery.html` displays the complete list.
+Add an entry to the media list in `gallery.js`. Use an ISO date (`YYYY-MM-DD`) to keep entries sorted newest first. Set `thumbnail` to an image in `portfolio/gallery/` and `href` to the full image or a public video URL. Set `category: "sports"` for entries that should also appear on the Athletics page. Other entries appear in Photos and videos on the full gallery. The homepage displays up to five entries across all categories.
 
 ## Papers, citations and traffic
 
