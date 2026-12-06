@@ -137,6 +137,11 @@ details li + li { margin-top: .22rem; }
   .content-layout { display: block; padding-top: 2.75rem; }
   .sidebar { display: none; }
 }
+.menu-toggle, .print-citations { display: none; }
+.paper-list { display: grid; gap: .65rem; margin-top: 1rem; }
+.paper-disclosure { margin: 0; }
+.paper-disclosure > summary { width: auto; color: var(--ink); padding-block: .25rem; }
+.paper-title { font-size: 1.05rem; }
 @media (max-width: 620px) {
   .hero-identity { flex-direction: column; align-items: flex-start; gap: 0; }
   .hero-headshot { width: 5rem; margin-block: .9rem 0; }
@@ -144,6 +149,10 @@ details li + li { margin-top: .22rem; }
   .frame { width: calc(100% - 36px); }
   .header-inner { display: grid; grid-template-columns: 1fr auto; gap: .2rem .7rem; padding-block: .5rem .3rem; }
   .top-nav { grid-column: 1 / -1; grid-row: 2; justify-content: space-between; flex-wrap: wrap; gap: .15rem .5rem; }
+  .header-inner:has(.menu-toggle:not([hidden])) { grid-template-columns: minmax(0, 1fr) auto auto; }
+  .menu-toggle { display: inline-flex; grid-column: 2; grid-row: 1; min-height: 36px; align-items: center; font: inherit; font-size: .9rem; font-weight: 620; color: var(--ink); background: transparent; border: 1px solid var(--line); border-radius: 5px; padding-inline: .55rem; cursor: pointer; }
+  .menu-toggle:not([hidden]) + .top-nav { justify-content: flex-start; gap: .15rem 1rem; }
+  .menu-toggle[aria-expanded="false"]:not([hidden]) + .top-nav { display: none; }
   .top-nav a { display: inline-flex; align-items: center; min-height: 36px; }
   .hero-inner { grid-template-columns: 1fr; padding-block: 3rem 2rem; gap: 2rem; }
   .snapshot .ornament { height: 65px; }
@@ -152,8 +161,14 @@ details li + li { margin-top: .22rem; }
   .research-grid { grid-template-columns: 1fr; }
   .contact { align-items: flex-start; flex-direction: column; padding: 1.35rem; }
 }
+@media (max-width: 380px) {
+  .header-inner:has(.menu-toggle:not([hidden])) .brand { white-space: normal; gap: .4rem; }
+  .header-inner:has(.menu-toggle:not([hidden])) .header-contact { padding-inline: .5rem; }
+}
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print {
+  .print-citations { display: block; padding-inline-start: 1.2rem; }
+  .print-citations li { margin-bottom: .45rem; break-inside: avoid; }
   @page { margin: 13mm; }
   html { font-size: 10pt; }
   .masthead, .sidebar, .hero-actions, .ornament, .filters, .footer, .skip, [data-web-only], summary { display: none !important; }

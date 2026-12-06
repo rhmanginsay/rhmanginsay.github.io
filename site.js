@@ -47,3 +47,19 @@ if ("IntersectionObserver" in window) {
   }, { rootMargin: "-17% 0px -63% 0px" });
   for (const link of links) observer.observe(document.querySelector(link.hash));
 }
+
+const menuToggle = document.querySelector(".menu-toggle");
+const mainNav = document.querySelector("#main-nav");
+menuToggle.hidden = false;
+
+menuToggle.addEventListener("click", () => {
+  const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+  menuToggle.setAttribute("aria-expanded", String(!isOpen));
+});
+
+mainNav.addEventListener("click", (event) => {
+  if (event.target.closest("a") && menuToggle.getAttribute("aria-expanded") === "true") {
+    menuToggle.setAttribute("aria-expanded", "false");
+    if (getComputedStyle(menuToggle).display !== "none") menuToggle.focus({ preventScroll: true });
+  }
+});
