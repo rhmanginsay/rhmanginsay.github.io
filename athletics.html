@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ralph Manginsay’s athletic CV, Brazilian jiu-jitsu competition results, memberships, and fitness interests.">
+  <title>Athletics | Ralph Manginsay</title>
+  <link rel="stylesheet" href="style.css?v=athletic-cv">
+  <script defer src="gallery.js"></script>
+  <script defer src="analytics.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="frame header-inner">
+      <a class="brand" href="./" aria-label="Ralph Manginsay, CV homepage"><span class="monogram">RM</span><span>Ralph Manginsay</span></a>
+      <nav class="top-nav" aria-label="Main navigation">
+        <a href="./">CV</a>
+        <a href="athletics.html" aria-current="page">Athletics</a>
+        <a href="papers.html">Papers</a>
+        <a href="gallery.html">Media Gallery</a>
+        <a href="testimonials.html">Testimonials</a>
+      </nav>
+      <a class="header-contact" href="#contact">Contact</a>
+    </div>
+  </header>
+  <main class="frame standalone-content sports-cv" id="main">
+    <header class="sports-intro">
+      <p class="eyebrow muted">Athletic CV</p>
+      <h1>Ralph H. Manginsay</h1>
+      <p>Brazilian jiu-jitsu blue belt and competitor based in Quezon City, Philippines.</p>
+      <button class="button primary" type="button" data-sports-print data-web-only hidden>Print / Save Athletic CV as PDF</button>
+    </header>
+    <section class="cv-section" id="achievements" aria-labelledby="achievements-title">
+      <div class="section-heading"><h2 id="achievements-title">Brazilian jiu-jitsu achievements</h2></div>
+      <ul class="athletics-list">
+            <li><strong>Blue belt promotion</strong><time datetime="2026-07-06">6 July 2026</time></li>
+            <li><strong>Gold and silver medals · Manila International Open Jiu Jitsu Championship 2026</strong><time datetime="2026-06-13">13 June 2026</time></li>
+            <li><strong>Silver medal · Marianas Pro Manila (Gi), White Belt Master Light</strong><time datetime="2026-04-25">25 April 2026</time></li>
+          </ul>
+          <a class="text-link" data-web-only href="https://asjjf.org/ranking/rankMemberDetails/1329251?pos=7">ASJJF competition results</a>
+    </section>
+    <section class="cv-section" id="affiliations" aria-labelledby="affiliations-title">
+      <div class="section-heading"><h2 id="affiliations-title">Athletic memberships</h2></div>
+      <article class="position">
+              <div>
+                <h4>Protinus Jiu-Jitsu</h4>
+                <p>Formerly Lucas Lepri Philippines · Makati City, Philippines</p>
+              </div>
+            </article>
+            <article class="position">
+              <p class="date">2026 – Present</p>
+              <div>
+                <h4><a href="https://asjjf.org/">Asian Sport Jiu-Jitsu Federation</a></h4>
+                <p>White Master 30 rankings as of <time datetime="2026-08-19">19 August 2026</time></p>
+                <p><a class="text-link" href="https://asjjf.org/ranking/rankMemberDetails/1329250?pos=37">Asia · No. 37</a></p>
+                <p><a class="text-link" href="https://asjjf.org/ranking/rankMemberDetails/1329251?pos=7">Philippines · No. 7</a></p>
+              </div>
+            </article>
+    </section>
+    <section class="cv-section" id="fitness" aria-labelledby="fitness-title">
+      <div class="section-heading"><h2 id="fitness-title">Training and fitness</h2></div>
+      <p>I train and compete in Brazilian jiu-jitsu and lift weights. I also enjoy hiking, swimming, cycling, and HIIT workouts.</p>
+    </section>
+    <section class="cv-section" id="gallery" data-web-only aria-labelledby="gallery-title">
+      <div class="section-heading"><h2 id="gallery-title">Sports media</h2></div>
+      <div class="gallery-grid" data-gallery-limit></div>
+      <a class="text-link" href="gallery.html">View full media gallery</a>
+    </section>
+    <section class="cv-section" id="contact" aria-labelledby="contact-title">
+      <div class="section-heading"><h2 id="contact-title">Contact</h2></div>
+      <p>Email <a href="mailto:rhmanginsay@gmail.com">rhmanginsay@gmail.com</a></p>
+      <p>LinkedIn <a href="https://www.linkedin.com/in/rhmanginsay/">linkedin.com/in/rhmanginsay</a></p>
+    </section>
+  </main>
+  <script>
+    const sportsPrintButton = document.querySelector("[data-sports-print]");
+    sportsPrintButton.hidden = false;
+    sportsPrintButton.addEventListener("click", () => window.print());
+  </script>
+</body>
+</html>

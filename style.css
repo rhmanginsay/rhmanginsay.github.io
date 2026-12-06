@@ -115,6 +115,10 @@ details li + li { margin-top: .22rem; }
 .standalone-content { padding-block: 3rem; }
 .standalone-content h1 { color: var(--ink); font-size: clamp(2.5rem, 7vw, 4rem); }
 .standalone-content p { margin-top: 1rem; }
+.sports-intro .eyebrow { margin-top: 0; }
+.sports-intro { margin-bottom: 2.5rem; }
+.sports-intro button { margin-top: 1rem; }
+.sports-cv .position > div:only-child { grid-column: 1 / -1; }
 .athletics-list { list-style: none; margin: .35rem 0 0; padding: 0; }
 .athletics-list li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .2rem 1rem; padding: .75rem 0; border-bottom: 1px solid var(--line); }
 .athletics-list time, .gallery-card figcaption span { color: var(--muted); font-size: .9rem; }
@@ -167,6 +171,11 @@ details li + li { margin-top: .22rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print {
+  .sports-cv { padding-block: 0; }
+  .sports-cv .sports-intro { margin-bottom: .8rem; }
+  .sports-cv h1 { font-size: 22pt; margin: .2rem 0; }
+  .sports-cv p { margin-top: .22rem; }
+  .sports-cv .athletics-list li { padding-block: .35rem; break-inside: avoid; }
   .print-citations { display: block; padding-inline-start: 1.2rem; }
   .print-citations li { margin-bottom: .45rem; break-inside: avoid; }
   @page { margin: 13mm; }
