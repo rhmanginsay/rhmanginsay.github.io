@@ -196,6 +196,7 @@ details li + li { margin-top: .22rem; }
   .skill-list > div { padding-block: .3rem; }
   .position .organization { margin: .1rem 0 .2rem; }
   .position details { margin-top: .2rem; }
+  details[data-print-expand]::details-content { content-visibility: visible; }
   .position, .research-card, .skill-list > div, .contact { break-inside: avoid; }
   .section-heading { padding-bottom: .25rem; border-bottom-width: 1px; break-after: avoid; }
   .research-card[hidden] { display: block !important; }
