@@ -6,6 +6,7 @@
   <meta name="description" content="Research papers, notes and thesis by Ralph Manginsay.">
   <title>Papers | Ralph Manginsay</title>
   <link rel="stylesheet" href="style.css">
+  <script defer src="research-filters.js"></script>
   <script defer src="analytics.js"></script>
 </head>
 <body>
@@ -28,8 +29,15 @@
     <section class="cv-section" aria-labelledby="paper-list-title">
       <div class="section-heading"><h2 id="paper-list-title">Research papers and thesis</h2></div>
       <p>Check author order and version details against the manuscript before citing unpublished work. For course papers, <a href="mailto:rhmanginsay@gmail.com">email me to inquire about access</a>. Sharing is subject to any required university clearance.</p>
+      <div class="filters" role="group" aria-label="Filter research by topic" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="education" aria-pressed="false">Education</button>
+        <button type="button" data-filter="health" aria-pressed="false">Health &amp; ageing</button>
+        <button type="button" data-filter="economy" aria-pressed="false">Economy &amp; shocks</button>
+      </div>
+      <p id="filter-status" class="sr-only" aria-live="polite"></p>
       <div class="paper-list">
-        <article class="research-card" id="jdvp-tvl">
+        <article class="research-card" id="jdvp-tvl" data-topic="education">
           <details class="paper-disclosure">
             <summary><span class="paper-title">Joint Delivery Voucher Program for Senior High School TVL</span></summary>
             <p class="card-meta">2026 · Policy evaluation</p>
@@ -43,7 +51,7 @@
             </details>
           </details>
         </article>
-        <article class="research-card" id="early-life-frailty">
+        <article class="research-card" id="early-life-frailty" data-topic="health">
           <details class="paper-disclosure">
             <summary><span class="paper-title">Early-Life Poverty and Frailty in Old Age</span></summary>
             <p class="card-meta">2025 course paper · Manuscript in development</p>
@@ -56,7 +64,7 @@
             </details>
           </details>
         </article>
-        <article class="research-card" id="free-tuition">
+        <article class="research-card" id="free-tuition" data-topic="education">
           <details class="paper-disclosure">
             <summary><span class="paper-title">Evaluating the Impact of Free Tuition on Tertiary Education Attendance in the Philippines</span></summary>
             <p class="card-meta">2025 · Unpublished research note</p>
@@ -68,7 +76,7 @@
             </details>
           </details>
         </article>
-        <article class="research-card" id="medical-supplies">
+        <article class="research-card" id="medical-supplies" data-topic="health economy">
           <details class="paper-disclosure">
             <summary><span class="paper-title">Supporting the Philippine Medical Supplies Sector under the Tatak Pinoy Strategy</span></summary>
             <p class="card-meta">2025 course paper · Manuscript in development</p>
@@ -80,7 +88,7 @@
             </details>
           </details>
         </article>
-        <article class="research-card" id="early-childhood-appraisal">
+        <article class="research-card" id="early-childhood-appraisal" data-topic="education">
           <details class="paper-disclosure">
             <summary><span class="paper-title">A Review of Economic Appraisal Practices of Early Childhood Education Programs</span></summary>
             <p class="card-meta">2024 · Unpublished course paper</p>
@@ -91,7 +99,7 @@
             </details>
           </details>
         </article>
-        <article class="research-card" id="capital-flight">
+        <article class="research-card" id="capital-flight" data-topic="economy">
           <details class="paper-disclosure">
             <summary><span class="paper-title">Capital Flight in the Philippines, 2000–2022</span></summary>
             <p class="card-meta">2024 · Unpublished course paper</p>
@@ -102,7 +110,7 @@
             </details>
           </details>
         </article>
-        <article class="research-card" id="typhoon-thesis">
+        <article class="research-card" id="typhoon-thesis" data-topic="economy">
           <details class="paper-disclosure">
             <summary><span class="paper-title">The Impact of Typhoons on Household Consumption and Saving Patterns in the Philippines</span></summary>
             <p class="card-meta">2014 · Undergraduate thesis</p>
@@ -126,6 +134,7 @@
       const paper = document.getElementById(location.hash.slice(1));
       const details = paper?.querySelector(".paper-disclosure");
       if (details) {
+        if (paper.hidden) document.querySelector('.filters button[data-filter="all"]').click();
         details.open = true;
         paper.scrollIntoView({ behavior: "instant" });
       }

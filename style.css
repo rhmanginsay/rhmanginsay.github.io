@@ -125,9 +125,17 @@ details li + li { margin-top: .22rem; }
 .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; margin-top: 1rem; }
 .gallery-card { max-width: 30rem; margin: 0; overflow: hidden; background: white; border: 1px solid var(--line); border-radius: 7px; }
 .gallery-card a { display: block; }
-.gallery-card a:focus-visible { outline-offset: -4px; }
+.gallery-card :is(a, .gallery-photo-button):focus-visible { outline-offset: -4px; }
+.gallery-photo-button { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
 .gallery-card img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; }
 .gallery-card figcaption { display: grid; gap: .15rem; padding: .8rem 1rem; }
+.view-only-photo { pointer-events: none; }
+[data-photo-surface] { -webkit-touch-callout: none; }
+.photo-viewer { max-width: min(64rem, calc(100% - 2rem)); max-height: calc(100% - 2rem); padding: 1rem; border: 1px solid var(--line); border-radius: 7px; background: var(--paper); color: var(--ink); }
+.photo-viewer::backdrop { background: rgb(0 0 0 / .75); }
+.photo-viewer-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: .75rem; }
+.photo-viewer-header h2 { font-size: 1.15rem; }
+.photo-viewer img { display: block; max-width: 100%; max-height: 75vh; margin-inline: auto; object-fit: contain; }
 .contact { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; margin-top: 3.8rem; padding: 1.6rem 1.75rem; background: var(--ink); border-radius: 7px; color: white; }
 .contact h2 { font-size: 2rem; }
 .contact p { margin-top: .42rem; color: #c4d7ce; }
@@ -182,7 +190,7 @@ details li + li { margin-top: .22rem; }
   @page { margin: 13mm; }
   html { font-size: 10pt; }
   body { line-height: 1.35; }
-  .masthead, .sidebar, .hero-actions, .ornament, .filters, .footer, .skip, [data-web-only], summary { display: none !important; }
+  .masthead, .sidebar, .hero-actions, .ornament, .filters, .footer, .skip, [data-web-only], .view-only-photo, .gallery-photo-button, summary { display: none !important; }
   body, .hero, .contact, .snapshot, .research-card { background: white !important; color: black !important; }
   .frame { width: 100%; }
   .print-only { display: block; }
