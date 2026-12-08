@@ -8,6 +8,27 @@
   <link rel="stylesheet" href="style.css?v=athletic-cv">
   <script defer src="gallery.js?v=media-categories"></script>
   <script defer src="analytics.js"></script>
+  <style>
+    .sports-timeline { list-style: none; padding: 0; margin: .5rem 0 1rem; }
+    .sports-timeline h4 { margin: 0; font-size: 1em; }
+    .sports-timeline .date { margin: 0; }
+    .sports-timeline p:not(.date) { margin-top: .3rem; }
+    .sports-timeline .sports-result strong { color: var(--ink); }
+    @media screen {
+      .sports-timeline .position { position: relative; padding-left: 1.4rem; border-left: 2px solid var(--line); }
+      .sports-timeline .position::before {
+        content: "";
+        position: absolute;
+        top: 1.7rem;
+        left: -6px;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: var(--ink);
+      }
+      .sports-timeline .date { font-weight: 650; }
+    }
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -35,32 +56,59 @@
       <button class="button primary" type="button" data-sports-print data-web-only hidden>Print / Save Athletic CV as PDF</button>
     </header>
     <section class="cv-section" id="achievements" aria-labelledby="achievements-title">
-      <div class="section-heading"><h2 id="achievements-title">Brazilian jiu-jitsu achievements</h2></div>
-      <ul class="athletics-list">
-            <li><strong>Blue belt promotion</strong><time datetime="2026-07-06">6 July 2026</time></li>
-            <li><strong>Gold (White Master 30 Light) and silver (White Master 30 Open Weight) · Manila International Open Jiu Jitsu Championship 2026</strong><time datetime="2026-06-13">13 June 2026</time></li>
-            <li><strong>Silver medal · Marianas Pro Manila (Gi), White Belt Master Light</strong><time datetime="2026-04-25">25 April 2026</time></li>
-          </ul>
-          <a class="text-link" data-web-only href="https://asjjf.org/ranking/rankMemberDetails/1329251?pos=7">ASJJF competition results</a>
+      <div class="section-heading"><h2 id="achievements-title">Athletics timeline</h2></div>
+      <h3>Brazilian jiu-jitsu</h3>
+      <ol class="sports-timeline" role="list">
+        <li class="position">
+          <p class="date"><time datetime="2026">2026</time> season</p>
+          <div>
+            <h4>SJJIF world ranking</h4>
+            <p class="sports-result"><strong><a href="https://sjjif.com/ranking/rankMemberDetails/1388132?pos=98">World · No. 98</a></strong></p>
+          </div>
+        </li>
+        <li class="position">
+          <p class="date">As of <time datetime="2026-08-19">19 Aug 2026</time></p>
+          <div>
+            <h4>ASJJF regional rankings</h4>
+            <p class="sports-result"><strong><a href="https://asjjf.org/ranking/rankMemberDetails/1329250?pos=37">Asia · No. 37</a></strong> / <strong><a href="https://asjjf.org/ranking/rankMemberDetails/1329251?pos=7">Philippines · No. 7</a></strong></p>
+            <p>White Master 30 division</p>
+          </div>
+        </li>
+        <li class="position">
+          <p class="date"><time datetime="2026-07-06">6 Jul 2026</time></p>
+          <div><h4>Blue belt promotion</h4></div>
+        </li>
+        <li class="position">
+          <p class="date"><time datetime="2026-06-13">13 Jun 2026</time></p>
+          <div>
+            <h4><a href="https://asjjf.org/main/eventInfo/1982">Manila International Open Jiu Jitsu Championship 2026</a></h4>
+            <p class="sports-result"><strong>Gold</strong> · White Master 30 Light<br><strong>Silver</strong> · White Master 30 Open Weight</p>
+            <p>Gateway 2 Mall, Quezon City, Philippines · Sport Jiu-Jitsu Philippines North Federation event</p>
+          </div>
+        </li>
+        <li class="position">
+          <p class="date"><time datetime="2026-04-25">25 Apr 2026</time></p>
+          <div>
+            <h4><a href="https://asjjfph.org/past-events/marianas-pro-manila-gi/">Marianas Pro Manila (Gi)</a></h4>
+            <p class="sports-result"><strong>Silver</strong> · White Master 30 Light</p>
+            <p>Gateway 2 Mall, Quezon City, Philippines · Philippines Asian Sports Jiujitsu Inc. with ASJJF</p>
+          </div>
+        </li>
+      </ol>
+      <a class="text-link" data-web-only href="https://asjjf.org/ranking/rankMemberDetails/1329251?pos=7">ASJJF competition results</a>
     </section>
     <section class="cv-section" id="affiliations" aria-labelledby="affiliations-title">
       <div class="section-heading"><h2 id="affiliations-title">Athletic memberships</h2></div>
       <article class="position">
-              <div>
-                <h4>Protinus Jiu-Jitsu</h4>
-                <p>Formerly Lucas Lepri Philippines · Makati City, Philippines</p>
-              </div>
-            </article>
-            <article class="position">
-              <p class="date">2026 – Present</p>
-              <div>
-                <h4><a href="https://asjjf.org/">Asian Sport Jiu-Jitsu Federation</a></h4>
-                <p>ASJJF White Master 30 rankings as of <time datetime="2026-08-19">19 August 2026</time></p>
-                <p><a class="text-link" href="https://asjjf.org/ranking/rankMemberDetails/1329250?pos=37">Asia · No. 37</a></p>
-                <p><a class="text-link" href="https://asjjf.org/ranking/rankMemberDetails/1329251?pos=7">Philippines · No. 7</a></p>
-                <p><a class="text-link" href="https://sjjif.com/ranking/rankMemberDetails/1388132?pos=98">SJJIF World · No. 98</a></p>
-              </div>
-            </article>
+        <div>
+          <h4>Protinus Jiu-Jitsu</h4>
+          <p>Formerly Lucas Lepri Philippines · Makati City, Philippines</p>
+        </div>
+      </article>
+      <article class="position">
+        <p class="date">2026 – Present</p>
+        <div><h4><a href="https://asjjf.org/">Asian Sport Jiu-Jitsu Federation</a></h4></div>
+      </article>
     </section>
     <section class="cv-section" id="fitness" aria-labelledby="fitness-title">
       <div class="section-heading"><h2 id="fitness-title">Training and fitness</h2></div>
