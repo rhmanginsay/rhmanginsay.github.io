@@ -158,6 +158,8 @@ details li + li { margin-top: .22rem; }
 .paper-detail-label { color: var(--accent); font-size: .89rem; font-weight: 680; }
 .paper-abstract > p, .paper-citation > p { margin-top: 0; }
 .paper-detail-label + p { margin-top: .25rem; }
+.paper-abstract { max-width: 76ch; }
+.paper-abstract > p + p { margin-top: .7rem; }
 .paper-citation { padding: .65rem .9rem; border-inline-start: 2px solid #c5d6ce; border-radius: 0 5px 5px 0; background: var(--paper); font-size: .92rem; }
 @media (max-width: 620px) {
   .hero-identity { flex-direction: column; align-items: flex-start; gap: 0; }

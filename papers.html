@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Research papers, notes and thesis by Ralph Manginsay.">
   <title>Papers | Ralph Manginsay</title>
-  <link rel="stylesheet" href="style.css?v=paper-abstracts">
+  <link rel="stylesheet" href="style.css?v=paper-descriptions">
   <script defer src="research-filters.js"></script>
   <script defer src="analytics.js"></script>
 </head>
@@ -31,13 +31,15 @@
       <p>Check author order and version details against the manuscript before citing unpublished work. For course papers, <a href="mailto:rhmanginsay@gmail.com">email me to inquire about access</a>. Sharing is subject to any required university clearance.</p>
       <div class="filters" role="group" aria-label="Filter research by topic" hidden>
         <button type="button" data-filter="all" aria-pressed="true">All</button>
-        <button type="button" data-filter="education" aria-pressed="false">Education</button>
-        <button type="button" data-filter="health" aria-pressed="false">Health &amp; ageing</button>
-        <button type="button" data-filter="economy" aria-pressed="false">Economy &amp; shocks</button>
+        <button type="button" data-filter="education" aria-pressed="false">Education &amp; skills</button>
+        <button type="button" data-filter="ageing" aria-pressed="false">Poverty &amp; ageing</button>
+        <button type="button" data-filter="industry" aria-pressed="false">Trade &amp; industrial policy</button>
+        <button type="button" data-filter="spending" aria-pressed="false">Public spending</button>
+        <button type="button" data-filter="economy" aria-pressed="false">Capital flows &amp; economic shocks</button>
       </div>
       <p id="filter-status" class="sr-only" aria-live="polite"></p>
       <div class="paper-list">
-        <article class="research-card" id="jdvp-tvl" data-topic="education">
+        <article class="research-card" id="jdvp-tvl" data-topic="education spending">
           <details class="paper-disclosure">
             <summary><span class="paper-title">Joint Delivery Voucher Program for Senior High School TVL</span></summary>
             <p class="card-meta">2026 · Policy evaluation</p>
@@ -50,61 +52,93 @@
             </div>
           </details>
         </article>
-        <article class="research-card" id="early-life-frailty" data-topic="health">
+        <article class="research-card" id="early-life-frailty" data-topic="ageing">
           <details class="paper-disclosure">
-            <summary><span class="paper-title">Early-Life Poverty and Frailty in Old Age</span></summary>
+            <summary><span class="paper-title">Early-Life Poverty and Frailty in Old Age: Evidence from the Longitudinal Study of Ageing and Health in the Philippines</span></summary>
             <p class="card-meta">2025 course paper · Manuscript in development</p>
-            <p>Examines how recalled childhood poverty and childhood community type relate to later-life frailty using the Longitudinal Study of Ageing and Health in the Philippines.</p>
-            <p>Course paper adviser and revision co-author: <a href="https://econ.upd.edu.ph/karl-robert-l-jandoc-phd/">Karl Robert L. Jandoc</a>. Benjo Delarmente is also co-authoring the revision.</p>
+            <p>Ralph Manginsay, <a href="https://econ.upd.edu.ph/karl-robert-l-jandoc-phd/">Karl Robert Jandoc</a>, and Benjo Delarmente.</p>
+            <div class="paper-abstract">
+              <h3 class="paper-detail-label">Preliminary abstract</h3>
+              <p>This study investigates whether childhood poverty has a lasting impact on frailty in old age, leveraging nationally representative data from the 2018 baseline survey of the Longitudinal Study of Ageing and Health in the Philippines. Frailty is measured using a validated 37-item deficit-accumulation index, spanning morbidity, sensory problems, daily functioning and depressive symptoms. Employing survey-weighted ordinary least squares and probit regressions, we estimate the association between retrospectively reported childhood socioeconomic status and frailty, controlling for adult socioeconomic position, health behaviors, and demographic factors.</p>
+              <p>Preliminary results show that older adults who recall growing up in poverty have significantly higher frailty scores and a greater probability of being frail, even after adjusting for adult education and wealth. Interaction analyses show that the adverse effects of childhood poverty are most pronounced among those raised in urban areas, suggesting that urban structural disadvantage amplifies long-term health risks. Robustness checks using alternative frailty codings confirm the persistence of these associations.</p>
+              <p>Our initial findings extend the life-course evidence on the long-run consequences of early deprivation to a lower-middle-income country context. The preliminary results underscore the critical importance of childhood poverty reduction and early investments in health and education as strategies for promoting healthy ageing and reducing future burdens of frailty in rapidly ageing societies.</p>
+            </div>
             <div class="paper-citation">
               <p class="paper-detail-label">Suggested citation</p>
-              <p>Manginsay, R. H., Jandoc, K. R. L., &amp; Delarmente, B. (n.d.). <cite>Early-life poverty and frailty in old age</cite> [Manuscript in preparation].</p>
+              <p>Manginsay, R. H., Jandoc, K. R. L., &amp; Delarmente, B. (n.d.). <cite>Early-life poverty and frailty in old age: Evidence from the Longitudinal Study of Ageing and Health in the Philippines</cite> [Manuscript in preparation].</p>
             </div>
           </details>
         </article>
-        <article class="research-card" id="free-tuition" data-topic="education">
+        <article class="research-card" id="free-tuition" data-topic="education spending">
           <details class="paper-disclosure">
-            <summary><span class="paper-title">Evaluating the Impact of Free Tuition on Tertiary Education Attendance in the Philippines</span></summary>
+            <summary><span class="paper-title">Evaluating the Impact of Free Tuition on Tertiary Education Attendance in the Philippines: An Initial Exploration</span></summary>
             <p class="card-meta">2025 · Unpublished research note</p>
-            <p>An initial exploration using the Annual Poverty Indicators Survey.</p>
-            <p>Co-authors: N. M. Caderao and M. M. Ramos. Written for the econometrics course taught by <a href="https://econ.upd.edu.ph/adrian-r-mendoza-phd/">Adrian R. Mendoza</a>.</p>
+            <p>Nissa Mariel Caderao, Ralph Manginsay, and Marissa Mae Ramos.</p>
+            <div class="paper-abstract">
+              <h3 class="paper-detail-label">Motivation</h3>
+              <p>In August 2017, the Philippines enacted Republic Act (RA) 10931, also known as the “Universal Access to Quality Tertiary Education Act” or the free college tuition law. This landmark legislation made tuition and other school fees free in state universities and colleges (SUCs), aiming to break down financial barriers to higher education and enhance accessibility for Filipino students. The law is the latest addition to the country’s long-standing efforts to promote equity in educational opportunities, building on earlier major reforms, such as RA 6655 or the Free Public Secondary Education Act of 1988 and RA 6728 or the Government Assistance to Students and Teachers in Private Education (GASTPE) Act of 1989, which were found to have long-term causal effects on schooling and income (Revilla &amp; Estudillo, 2022).</p>
+              <p>The policy, however, has ignited debates about its sustainability and broader implications. In a position paper submitted to then-President Rodrigo R. Duterte, the country’s economic managers, Socioeconomic Planning Secretary Ernesto M. Pernia, Finance Secretary Carlos G. Dominguez, and Budget and Management Secretary Benjamin E. Diokno, argued that it disproportionately benefits non-poor students who predominate in SUCs, strains fiscal resources, and overlooks broader costs such as living expenses, which continue to hinder access for low-income families. Sicat (2018) cautioned that the policy could also affect the quality of education in SUCs, as limited budgets could hinder their ability to expand and improve services.</p>
+              <p>While debates persist on the government’s provision of quality and accessible education with a focus on fiscal prudence and long-term sustainability, little is known about how removing tuition fees influenced attendance in tertiary schools in the country. Has the policy increased enrollment rates in tertiary institutions? Has it shifted students toward public institutions, or has it created unintended effects, such as crowding out private colleges and universities? This paper examines the impact of free tertiary education on overall school attendance in the Philippines, with additional insights into enrollment patterns across public and private institutions. The study uses Annual Poverty Indicators Survey data and three estimation strategies: ordinary least squares (OLS), reduced form (intention-to-treat, ITT), and instrumental variables (IV) estimation via two-stage least squares (2SLS).</p>
+            </div>
+            <p>Written for the econometrics course taught by <a href="https://econ.upd.edu.ph/adrian-r-mendoza-phd/">Adrian R. Mendoza</a>.</p>
             <div class="paper-citation">
               <p class="paper-detail-label">Suggested citation</p>
-              <p>Manginsay, R. H., Caderao, N. M., &amp; Ramos, M. M. (2025). <cite>Evaluating the impact of free tuition on tertiary education attendance in the Philippines</cite> [Unpublished research note].</p>
+              <p>Caderao, N. M., Manginsay, R. H., &amp; Ramos, M. M. (2025). <cite>Evaluating the impact of free tuition on tertiary education attendance in the Philippines: An initial exploration</cite> [Unpublished research note].</p>
             </div>
           </details>
         </article>
-        <article class="research-card" id="medical-supplies" data-topic="health economy">
+        <article class="research-card" id="medical-supplies" data-topic="industry spending">
           <details class="paper-disclosure">
-            <summary><span class="paper-title">Supporting the Philippine Medical Supplies Sector under the Tatak Pinoy Strategy</span></summary>
+            <summary><span class="paper-title">Medical Supplies under the Tatak Pinoy Strategy: Export Competitiveness, Domestic Demand, and the Procurement Channel</span></summary>
             <p class="card-meta">2025 course paper · Manuscript in development</p>
-            <p>Examines policy support for the domestic medical supplies sector.</p>
-            <p>The revision is in progress with <a href="https://cids.up.edu.ph/wp-content/uploads/2022/04/PPMS-2020-02-Going-Aginst-the-Grain_The-Unifrutti-Transformational-Business-Partnership-Model-Online-Ver..pdf#page=97">Annette Balaoing-Pelkmans</a> as co-author.</p>
+            <p>Ralph Manginsay and <a href="https://cids.upd.edu.ph/wp-content/uploads/2022/04/PPMS-2020-02-Going-Aginst-the-Grain_The-Unifrutti-Transformational-Business-Partnership-Model-Online-Ver..pdf#page=97">Annette Balaoing-Pelkmans</a>.</p>
+            <div class="paper-abstract">
+              <h3 class="paper-detail-label">Working abstract</h3>
+              <p>This paper examines Philippine medical supplies under the Tatak Pinoy Strategy through export competitiveness, domestic demand, and government procurement. It defines a 47-code primary basket, with 16 mixed-use codes reserved for sensitivity analysis. Official UN Comtrade preview data record 2024 Philippine primary-basket exports of USD 586.6 million and imports of USD 697.2 million, but changing source classifications prevent a harmonized trend interpretation.</p>
+              <p>PSA’s 2017 ASPBI reports 58 formal-sector establishments, 17,581 workers, and PHP 9.37 billion in value added in medical and dental instruments and supplies. Official PhilGEPS aggregates show PHP 23.75 billion in 2023 contracts under three medical category headings, but do not identify domestic production.</p>
+              <p>The completed study will combine RCA with PRODY and EXPY to distinguish existing strengths from feasible upgrading opportunities. The provisional policy implication is to coordinate quality infrastructure, supplier development, and performance-based procurement through a dedicated Sector Development Unit.</p>
+            </div>
             <div class="paper-citation">
               <p class="paper-detail-label">Suggested citation</p>
-              <p>Manginsay, R. H., &amp; Balaoing-Pelkmans, A. O. (n.d.). <cite>Supporting the Philippine medical supplies sector under the Tatak Pinoy strategy</cite> [Manuscript in preparation].</p>
+              <p>Manginsay, R. H., &amp; Balaoing-Pelkmans, A. O. (n.d.). <cite>Medical supplies under the Tatak Pinoy Strategy: Export competitiveness, domestic demand, and the procurement channel</cite> [Manuscript in preparation].</p>
             </div>
           </details>
         </article>
-        <article class="research-card" id="early-childhood-appraisal" data-topic="education">
+        <article class="research-card" id="early-childhood-appraisal" data-topic="education spending">
           <details class="paper-disclosure">
-            <summary><span class="paper-title">A Review of Economic Appraisal Practices of Early Childhood Education Programs</span></summary>
+            <summary><span class="paper-title">A Review of Economic Appraisal Practices of Early Childhood Education Programs and Its Implications for the Philippines</span></summary>
             <p class="card-meta">2024 · Unpublished course paper</p>
-            <p>Reviews appraisal practices and considers their implications for the Philippines.</p>
+            <p>Ralph Manginsay.</p>
+            <div class="paper-abstract">
+              <h3 class="paper-detail-label">Introduction</h3>
+              <p>Early Childhood Education (ECE) is widely acknowledged as a critical foundation for lifelong learning, development, and well-being. Evidence underscores the transformative impact of high-quality ECE programs on children’s cognitive, socioemotional, and behavioral development, leading to long-term benefits such as higher educational attainment, better health outcomes, and improved economic productivity. For developing nations like the Philippines, ECE is a vital tool in addressing educational inequities and fostering inclusive growth. However, significant challenges remain, including resource limitations, regional disparities, and fragmented data systems, which hinder the effective implementation and evaluation of ECE programs.</p>
+              <p>This paper reviews the literature on economic appraisal methods for ECE programs and considers their application in the Philippines.</p>
+            </div>
             <div class="paper-citation">
               <p class="paper-detail-label">Suggested citation</p>
-              <p>Manginsay, R. H. (2024). <cite>A review of economic appraisal practices of early childhood education programs</cite> [Unpublished course paper].</p>
+              <p>Manginsay, R. H. (2024). <cite>A review of economic appraisal practices of early childhood education programs and its implications for the Philippines</cite> [Unpublished course paper].</p>
             </div>
           </details>
         </article>
         <article class="research-card" id="capital-flight" data-topic="economy">
           <details class="paper-disclosure">
             <summary><span class="paper-title">Capital Flight in the Philippines, 2000–2022</span></summary>
-            <p class="card-meta">2024 · Unpublished course paper</p>
+            <p class="card-meta">2024 · Unpublished briefing paper</p>
+            <p>Ralph Manginsay.</p>
+            <div class="paper-abstract">
+              <h3 class="paper-detail-label">Paper description</h3>
+              <p>This briefing paper draws on Beja (2006) and Boyce and Zarsky (1988) to examine capital flight in the Philippines. It seeks to replicate and extend earlier estimates using publicly available macroeconomic data from 2000 to 2022.</p>
+            </div>
+            <div class="paper-abstract">
+              <h3 class="paper-detail-label">Introduction</h3>
+              <p>Boyce and Zarsky (1988) define capital flight as the “movement of private capital from one jurisdiction to another in order to reduce the actual or potential level of social control over the capital.” They distinguish it from capital flows driven by higher returns or portfolio diversification. Capital flight is motivated by the desire to preserve assets and keep them beyond the control of domestic authorities, particularly during unusual economic or governance conditions.</p>
+              <p>Beja (2006) estimated capital flight from the Philippines at USD 16 billion in the 1970s, USD 36 billion in the 1980s, USD 43 billion in the 1990s, and USD 36 billion from 2000 to 2002.</p>
+              <p>The paper seeks to identify and estimate capital flight or inflows from 2000 to 2022 and describes how significant economic and governance developments may have influenced these movements.</p>
+            </div>
             <p>Written for the macroeconomics course taught by <a href="https://upse.beesites.net/about-upse/">Gabriel Angelo B. Domingo</a>.</p>
             <div class="paper-citation">
               <p class="paper-detail-label">Suggested citation</p>
-              <p>Manginsay, R. H. (2024). <cite>Capital flight in the Philippines, 2000–2022</cite> [Unpublished course paper].</p>
+              <p>Manginsay, R. H. (2024). <cite>Capital flight in the Philippines, 2000–2022</cite> [Unpublished briefing paper].</p>
             </div>
           </details>
         </article>
