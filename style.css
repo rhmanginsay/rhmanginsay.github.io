@@ -59,7 +59,8 @@ button { font: inherit; }
 h1 { margin: .8rem 0; font: 400 clamp(3rem, 6.55vw, 5.25rem)/1.05 var(--serif); letter-spacing: -.052em; }
 .role { font-size: clamp(1rem, 1.7vw, 1.28rem); font-weight: 600; color: #e0efe7; }
 .intro { max-width: 36rem; margin-top: .9rem; color: #cbded6; font-size: 1.04rem; }
-.availability { display: flex; flex-wrap: wrap; gap: .1rem 1.2rem; margin-top: 1.35rem; font-size: .92rem; }
+.availability { max-width: 36rem; margin-top: 1.35rem; font-size: .92rem; }
+.inquiries { margin-block: .25rem; color: #cbded6; }
 .availability-status { padding-left: 1.07rem; text-indent: -1.07rem; }
 .availability-status::before { content: ""; display: inline-block; width: .52rem; margin-right: .55rem; height: .52rem; border-radius: 50%; background: #83e2a9; }
 .availability a { font-weight: 650; }
@@ -191,7 +192,7 @@ details li + li { margin-top: .22rem; }
 .footer a { text-decoration: none; }
 /* Bibliography */
 .paper-list .research-card { padding: 0; }
-.paper-disclosure { margin: 0; }
+.paper-disclosure { margin: 0; overflow-wrap: anywhere; }
 .paper-disclosure > summary { display: block; position: relative; width: auto; color: var(--link); padding: 1.15rem 3rem 1.15rem 0; list-style: none; }
 .paper-disclosure > summary::-webkit-details-marker { display: none; }
 .paper-disclosure > summary::after { content: "+"; position: absolute; right: .45rem; top: 50%; transform: translateY(-50%); font: 1.6rem/1 var(--sans); }
@@ -200,7 +201,7 @@ details li + li { margin-top: .22rem; }
 .paper-disclosure > summary:hover .paper-title { text-decoration: underline; text-underline-offset: .18em; }
 .paper-disclosure[open] { padding-bottom: 1.4rem; }
 .paper-disclosure[open] summary:not(:hover) .paper-title { color: var(--ink); }
-.paper-disclosure > p, .paper-abstract { max-width: 76ch; }
+.paper-disclosure p { text-wrap: pretty; }
 .paper-abstract, .paper-citation, .citation-note { margin-top: 1.15rem; }
 .paper-detail-label { color: var(--accent); font: 680 .9rem/1.5 var(--sans); letter-spacing: normal; }
 .paper-detail-label + p { margin-top: .35rem; }
