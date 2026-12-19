@@ -307,6 +307,8 @@ details li + li { margin-top: .22rem; }
   .print-skills .skill-list > div { grid-template-columns: 9.25rem 1fr; gap: .6rem; padding-block: .12rem; }
   .print-skills .skill-list dd { color: #333; }
   #experience .position, #education .position, .print-skills .skill-list > div { border-bottom: 0; }
+  .hero-identity { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+  .print-update { font-size: 9pt; white-space: nowrap; }
   .hero-identity h1 { font-size: 22pt; line-height: 1.05; margin: .25rem 0 .35rem; }
   .hero .role { font-size: 11pt; }
   .hero .intro { margin-top: .35rem; }
