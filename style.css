@@ -126,7 +126,8 @@ details li + li { margin-top: .22rem; }
 .research-card { padding-block: 1.4rem; border-bottom: 1px solid var(--line); }
 .card-meta { display: block; color: var(--accent); letter-spacing: .02em; font-size: .85rem; margin-bottom: .32rem; }
 .research-card h3, .paper-title { font-size: 1.16rem; line-height: 1.42; }
-.research-card h3 + p { margin-top: .5rem; }
+.research-card h3 + p, .byline + p { margin-top: .5rem; }
+.byline { font-size: .95rem; font-weight: 550; }
 .research-card h3 a { text-decoration: none; }
 .research-card h3 a:is(:hover, :focus-visible) { text-decoration: underline; }
 .research-card h3 a::after, .text-link::after { content: " →"; white-space: nowrap; }
@@ -186,7 +187,8 @@ details li + li { margin-top: .22rem; }
 .contact { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; margin-top: 3.8rem; padding: 1.6rem 1.75rem; background: var(--ink); border-radius: 7px; color: white; }
 .contact h2 { font-size: 2rem; }
 .contact p { margin-top: .42rem; color: #c4d7ce; }
-.contact a { flex-shrink: 0; overflow-wrap: anywhere; }
+.contact-actions { display: flex; gap: .65rem; flex: none; flex-wrap: wrap; max-width: 100%; }
+.contact-actions .button { white-space: nowrap; }
 .footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .89rem; }
 .footer .frame { display: flex; justify-content: space-between; gap: 1rem; padding-block: 1.15rem; }
 .footer a { text-decoration: none; }
@@ -257,7 +259,8 @@ details li + li { margin-top: .22rem; }
   .position, .skill-list > div { grid-template-columns: minmax(0, 1fr); gap: .25rem; }
   .position > div:last-child { grid-column: 1; }
   .contact { align-items: flex-start; flex-direction: column; padding: 1.35rem; }
-  .contact > div { max-width: 100%; }
+  .contact-actions { width: 100%; gap: .5rem; }
+  .contact-actions .button { flex: 1 0 auto; padding-inline: .55rem; }
   .cv-section + .cv-section { margin-top: 2.75rem; }
   .standalone-content { padding-block: 2rem; }
   .filters { gap: .35rem; }
@@ -277,8 +280,9 @@ details li + li { margin-top: .22rem; }
   .sports-cv .sports-intro { margin-bottom: .8rem; }
   .sports-cv h1 { font-size: 22pt; margin: .2rem 0; }
   .sports-cv p { margin-top: .22rem; }
-  .print-citations { display: block; padding-inline-start: 1.2rem; }
+  .print-citations { display: block; margin-block: .45rem; padding-inline-start: 1.2rem; }
   .print-citations li:first-child { break-before: avoid; }
+  .print-papers { break-before: avoid; }
   .print-citations li { margin-bottom: .45rem; break-inside: avoid; }
   @page { margin: 13mm; }
   html { font-size: 10pt; }
@@ -288,6 +292,7 @@ details li + li { margin-top: .22rem; }
   .frame { width: 100%; }
   .print-only { display: block; }
   .hero-inner { display: block; padding-block: 0 .65rem; }
+  .hero-content { position: static; z-index: auto; }
   .hero-label { display: none; }
   .hero .intro { max-width: none; font-size: 10pt; }
   .print-contact-line, .print-interests, .print-papers { margin-top: .35rem; }
@@ -302,6 +307,8 @@ details li + li { margin-top: .22rem; }
   .print-skills .skill-list > div { grid-template-columns: 9.25rem 1fr; gap: .6rem; padding-block: .12rem; }
   .print-skills .skill-list dd { color: #333; }
   #experience .position, #education .position, .print-skills .skill-list > div { border-bottom: 0; }
+  .hero-identity { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+  .print-update { font-size: 9pt; white-space: nowrap; }
   .hero-identity h1 { font-size: 22pt; line-height: 1.05; margin: .25rem 0 .35rem; }
   .hero .role { font-size: 11pt; }
   .hero .intro { margin-top: .35rem; }
@@ -316,7 +323,7 @@ details li + li { margin-top: .22rem; }
   .position .date { font-size: 9pt; white-space: nowrap; }
   .position .organization { margin: .1rem 0 .2rem; }
   .position details { margin-top: .2rem; }
-  details[data-print-expand]::details-content { content-visibility: visible; }
+  .position details::details-content { content-visibility: visible; }
   .position, .research-card, .skill-list > div, .contact { break-inside: avoid; }
   .section-heading { padding-bottom: .25rem; border-bottom: .6pt solid #333; break-after: avoid; }
   .standalone-content { padding-block: 0; }
