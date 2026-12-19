@@ -4,6 +4,7 @@ const projects = Array.from(document.querySelectorAll(".research-card"));
 const filterStatus = document.querySelector("#filter-status");
 
 filterGroup.hidden = false;
+filterStatus.textContent = `Showing all ${projects.length} research items`;
 filterGroup.addEventListener("click", (event) => {
   const selected = event.target.closest("button[data-filter]");
   if (!selected) return;
@@ -18,5 +19,17 @@ filterGroup.addEventListener("click", (event) => {
     project.hidden = !matches;
     visibleCount += Number(matches);
   }
-  filterStatus.textContent = `${visibleCount} research ${visibleCount === 1 ? "item" : "items"} shown.`;
+  filterStatus.textContent = `Showing ${visibleCount} of ${projects.length} research items`;
 });
+
+if (document.querySelector(".paper-list")) {
+  function openLinkedPaper() {
+    const paper = document.getElementById(location.hash.slice(1));
+    if (!paper?.matches(".paper-list article")) return;
+    if (paper.hidden) filterGroup.querySelector('[data-filter="all"]').click();
+    paper.querySelector("details").open = true;
+    paper.scrollIntoView({ behavior: "instant" });
+  }
+  openLinkedPaper();
+  window.addEventListener("hashchange", openLinkedPaper);
+}
