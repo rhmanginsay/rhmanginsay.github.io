@@ -344,10 +344,17 @@ details li + li { margin-top: .22rem; }
   a[href] { color: black; text-decoration: none !important; }
 }
 
-/* Homepage links use theme colors rather than underlines. */
+/* Site-wide screen links use theme colors rather than underlines. */
 @media screen {
-  body.home-page a,
-  body.home-page a:is(:hover, :focus-visible, :active) {
+  body a,
+  body a:is(:hover, :focus-visible, :active),
+  body .top-nav a[aria-current="page"],
+  body .paper-disclosure > summary:hover .paper-title,
+  body summary:hover {
     text-decoration: none;
+  }
+  body .top-nav a[aria-current="page"] {
+    color: var(--link);
+    font-weight: 750;
   }
 }
