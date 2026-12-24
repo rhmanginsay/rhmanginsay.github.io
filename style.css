@@ -358,3 +358,14 @@ details li + li { margin-top: .22rem; }
     font-weight: 750;
   }
 }
+
+/* Align research introduction and topic filters with the paper list. */
+@media screen {
+  .papers .page-intro p:not(.eyebrow) { max-width: none; width: 100%; }
+  .papers .filters { width: 100%; max-width: none; }
+  .papers .filters button { flex: 0 0 auto; max-width: 100%; white-space: normal; }
+}
+@media screen and (min-width: 851px) {
+  .papers .filters { flex-wrap: nowrap; gap: .4rem; }
+  .papers .filters button { flex: 1 1 auto; min-width: 0; padding-inline: .55rem; line-height: 1.3; }
+}
