@@ -372,9 +372,9 @@ details li + li { margin-top: .22rem; }
 
 @media screen {
   #gallery [data-gallery-carousel] { display: block; }
-  #gallery [data-gallery-carousel] .gallery-card { max-width: 100%; }
+  #gallery [data-gallery-carousel] .gallery-card { max-width: min(100%, 28rem); margin-inline: auto; }
   #gallery [data-gallery-carousel] .gallery-card[hidden] { display: none; }
-  #gallery [data-gallery-carousel] img { aspect-ratio: 16 / 10; object-fit: contain; background: #e9efeb; max-height: 28rem; }
+  #gallery [data-gallery-carousel] img { aspect-ratio: 1 / 1; object-fit: cover; }
   .gallery-carousel-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .65rem; margin-block: .8rem; }
   .gallery-carousel-controls span { color: var(--muted); font-variant-numeric: tabular-nums; }
 }
