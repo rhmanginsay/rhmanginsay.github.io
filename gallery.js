@@ -49,7 +49,7 @@ for (const grid of document.querySelectorAll("[data-gallery-limit]")) {
   const section = grid.closest("[data-gallery-section]");
   if (section) section.hidden = items.length === 0;
   const limit = Number(grid.dataset.galleryLimit) || items.length;
-  for (const item of items.slice(0, limit)) {
+  for (const item of grid.hasAttribute("data-gallery-carousel") ? items : items.slice(0, limit)) {
     const card = document.createElement("figure");
     card.className = "gallery-card";
 
@@ -85,4 +85,53 @@ for (const grid of document.querySelectorAll("[data-gallery-limit]")) {
     card.append(opener, caption);
     grid.append(card);
   }
+}
+
+for (const grid of document.querySelectorAll("[data-gallery-carousel]")) {
+  const cards = Array.from(grid.children);
+  if (cards.length < 2) continue;
+  grid.setAttribute("role", "region");
+  grid.setAttribute("aria-label", "Gallery photo carousel");
+  const controls = document.createElement("div");
+  controls.className = "gallery-carousel-controls";
+  const makeButton = (label) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "button";
+    button.textContent = label;
+    controls.append(button);
+    return button;
+  };
+  const previous = makeButton("Previous");
+  const counter = document.createElement("span");
+  controls.append(counter);
+  const next = makeButton("Next");
+  const toggle = makeButton("Pause");
+  grid.after(controls);
+  let index = 0;
+  let paused = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let hovering = false;
+  let timer;
+  function show(i) {
+    index = (i + cards.length) % cards.length;
+    cards.forEach((card, n) => { card.hidden = n !== index; });
+    counter.textContent = (index + 1) + " / " + cards.length;
+  }
+  function schedule() {
+    clearInterval(timer);
+    toggle.textContent = paused ? "Play" : "Pause";
+    if (!paused && !hovering && !document.hidden) {
+      timer = setInterval(() => {
+        if (!grid.contains(document.activeElement) && !controls.contains(document.activeElement) && !photoViewer?.open) show(index + 1);
+      }, 5000);
+    }
+  }
+  previous.addEventListener("click", () => { show(index - 1); schedule(); });
+  next.addEventListener("click", () => { show(index + 1); schedule(); });
+  toggle.addEventListener("click", () => { paused = !paused; schedule(); });
+  grid.addEventListener("mouseenter", () => { hovering = true; schedule(); });
+  grid.addEventListener("mouseleave", () => { hovering = false; schedule(); });
+  document.addEventListener("visibilitychange", schedule);
+  show(0);
+  schedule();
 }
